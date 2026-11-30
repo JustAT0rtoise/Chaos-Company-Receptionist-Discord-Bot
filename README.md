@@ -7,6 +7,10 @@
 ## Overview
 The Chaos Company Receptionist is a [Discord bot](https://en.wikipedia.org/wiki/Discord#Developer_tools_and_bots) made with C\# and .NET, using the [Discord.Net](https://github.com/discord-net/Discord.Net) wrapper for the Discord API and [MySQL Connector](https://dev.mysql.com/doc/connector-net/en/) to get game data stored on my self-hosted servers. 
 
+Its main purpose is to provide players of my game, Chaos Company, with the ability to view their own or other players' statistics from outside the game.
+
+<!-- TODO: Add a section showing the general flow of how the project works w/ a visual diagram + a video of it working -->
+
 ## Purpose of this Repository
 This is a public-facing repository of my "Chaos Company Receptionist" Discord bot. This repository is for:
 - Reporting issues or suggesting new features.
@@ -23,7 +27,6 @@ This command is used as an easy check to see if the bot is currently active and 
 - If the bot is running, you will receive a "Pong!"
 <img width="392" height="166" alt="image" src="https://github.com/user-attachments/assets/b598fa12-b9fb-417d-8261-b563989eac3b" />
 
-
 - Otherwise, you will receive Discord's default "application did not respond" message.
 
 ### /employee-data
@@ -35,6 +38,7 @@ This command is used to get a player's data from the Chaos Company game.
 ### /active-server *(in-progress)*
 This command is used to get the info of a specific server by specifying its GUID:
 `/active-server server-guid: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
+
 Getting a server's GUID is possible by getting it in-game or with the following command:
 
 ### /servers *(in-progress)*
