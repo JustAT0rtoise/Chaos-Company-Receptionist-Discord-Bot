@@ -25,7 +25,8 @@ Below are the commands you can _currently_ run:
 ### /ping
 This command is used as an easy check to see if the bot is currently active and running.
 - If the bot is running, you will receive a "Pong!"
-<img width="392" height="166" alt="image" src="https://github.com/user-attachments/assets/b598fa12-b9fb-417d-8261-b563989eac3b" />
+<!-- Original: width="550" height="143"  -->
+<img alt="image" src="https://github.com/user-attachments/assets/e833ca34-0cae-46c8-8176-050105d5ae13" width="35%" height="auto"/>
 
 - Otherwise, you will receive Discord's default "application did not respond" message.
 
@@ -33,7 +34,8 @@ This command is used as an easy check to see if the bot is currently active and 
 This command is used to get a player's data from the Chaos Company game. 
 - This can be done by either searching for their name: `/employee-data username: SomeUsername`
 - Or by searching for their Roblox UserID: `/employee-data userid: 1234567`
-<img width="384" height="385" alt="image" src="https://github.com/user-attachments/assets/a0238b31-66f0-4089-b3f1-c4f8a0b7ab56" />
+<!-- Original: width="384" height="385" -->
+<img alt="image" src="https://github.com/user-attachments/assets/a0238b31-66f0-4089-b3f1-c4f8a0b7ab56" width="35%" height="auto" /> 
 
 ### /active-server *(in-progress)*
 This command is used to get the info of a specific server by specifying its GUID:
